@@ -1,3 +1,5 @@
+#Họ tên : Phạm Đình Luân
+#MSSV: 23810310282
 # Admin QLSP Filament
 
 Phan he Admin duoc xay dung bang Laravel 11 va Filament 3.2 de quan ly danh muc va san pham.
@@ -22,7 +24,7 @@ Phan he Admin duoc xay dung bang Laravel 11 va Filament 3.2 de quan ly danh muc 
   - Upload 1 anh dai dien
   - Tim kiem theo ten
   - Loc theo danh muc
-  - Dinh dang gia VN�
+  - Dinh dang gia VNÐ
 - Truong sang tao:
   - `discount_percent`
   - Tu dong tinh `discounted_price` de hien thi gia sau giam
@@ -42,10 +44,4 @@ Dang nhap admin tai:
 http://127.0.0.1:8000/admin
 ```
 
-## Luu y
 
-- Truoc khi nop bai, hay doi `APP_MSSV` thanh MSSV that cua ban roi chay lai:
-
-```bash
-php artisan migrate:fresh --seed
-```
